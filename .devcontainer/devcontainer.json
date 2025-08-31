@@ -1,0 +1,28 @@
+{
+  "name": "ts-rate-limiter",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspace",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "installZsh": true,
+      "configureZshAsDefaultShell": true,
+      "installOhMyZsh": true
+    },
+    "ghcr.io/devcontainers-extra/features/k6:1": {},
+    "ghcr.io/devcontainers/features/python:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.vscode-typescript-next",
+        "ms-vscode.vscode-json"
+      ],
+      "openFiles": [
+        "../.nurburgdev/README.md"
+      ]
+    }
+  },
+  "postCreateCommand": "pip install tavern && npm install",
+  "forwardPorts": [3000]
+}

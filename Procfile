@@ -1,0 +1,1 @@
+web: cp .env.prod .env && npm install && npm run build && node dist/app.js
